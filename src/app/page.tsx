@@ -159,11 +159,11 @@ const dcicCards = [
   },
   {
     title: "充电桩布局",
-    desc: "K-Means+LSTM智能选址",
+    desc: "珠三角网络洞察 · 交互式选址分析",
     icon: MapPin,
     color: "from-purple-500 to-indigo-500",
     iconBg: "bg-purple-100 text-purple-600",
-    href: "/dcic/ev-charger-ai",
+    href: "/charging-network-insight.html",
   },
   {
     title: "具身AI",
