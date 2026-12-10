@@ -39,6 +39,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { useSiteData } from "@/hooks/use-data";
 import { getTypeStyle } from "@/lib/data";
 import { DATA_SOURCE_LINKS } from "@/lib/constants";
+import articlesData from "../../public/data/articles.json";
 
 // ===== 品牌配置 =====
 const BRAND_NAME = "TOPGO SOLAR";
@@ -183,10 +184,13 @@ const dcicCards = [
 ];
 
 export default function Home() {
-  const { projects, stats, loading } = useSiteData();
+  const { stats, loading } = useSiteData();
 
-  // 首页只展示最新 8 条项目预览，全量列表在 /projects
-  const previewProjects = useMemo(() => projects.slice(0, 8), [projects]);
+  // 首页展示公众号高阅读深度文章预览，全量列表在 /news
+  const previewArticles = useMemo(
+    () => articlesData.articles.slice(0, 6),
+    [],
+  );
 
   const navStats: Record<string, string> = useMemo(
     () => ({
@@ -334,114 +338,80 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 项目数据列表 */}
+      {/* 深度文章（公众号真实高阅读内容，来源可核验） */}
       <section
-        id="projects"
+        id="articles"
         className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8"
       >
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
-            <Building2 className="w-5 h-5 text-blue-600" />
-            项目数据
+            <BookOpen className="w-5 h-5 text-rose-600" />
+            深度文章
             <span className="text-xs font-normal text-slate-400">
-              共 {projects.length} 条
+              公众号「光伏储能AI引擎」按真实阅读量排序
             </span>
           </h2>
-          <a
-            href="/projects"
+          <Link
+            href="/news"
             className="inline-flex items-center gap-1 text-xs text-blue-600 hover:text-blue-800 hover:underline font-medium whitespace-nowrap"
           >
             查看全部
             <ArrowRight className="w-3 h-3" />
-          </a>
+          </Link>
         </div>
 
-        <div className="space-y-3">
-          {previewProjects.map((p) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+          {previewArticles.map((a) => (
             <Card
-              key={p.id}
+              key={a.id}
               className="hover:shadow-md transition-shadow border border-slate-200/80 shadow-sm"
             >
               <CardContent className="p-4">
-                <div className="flex items-start justify-between gap-3">
-                  <div className="flex-1 min-w-0">
-                    <h3 className="font-semibold text-slate-900 text-sm leading-snug mb-2">
-                      {p.name}
-                    </h3>
-                    <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-xs text-slate-500">
-                      {p.type && (
-                        <Badge
-                          variant="outline"
-                          className={getTypeStyle(p.type)}
-                        >
-                          {p.type}
-                        </Badge>
-                      )}
-                      {p.province && (
-                        <span className="flex items-center gap-1">
-                          <MapPin className="w-3 h-3" />
-                          {p.province}
-                        </span>
-                      )}
-                      {p.capacity && (
-                        <span className="flex items-center gap-1">
-                          <Zap className="w-3 h-3" />
-                          {p.capacity}
-                        </span>
-                      )}
-                      {p.amount && (
-                        <span className="flex items-center gap-1">
-                          <TrendingUp className="w-3 h-3" />
-                          {p.amount}
-                        </span>
-                      )}
-                      {p.company && (
-                        <span className="flex items-center gap-1">
-                          <Building2 className="w-3 h-3" />
-                          {p.company}
-                        </span>
-                      )}
-                      {p.date && (
-                        <span className="flex items-center gap-1">
-                          <Clock className="w-3 h-3" />
-                          {p.date}
-                        </span>
-                      )}
-                    </div>
-                    {p.summary && (
-                      <p className="text-xs text-slate-400 mt-2 line-clamp-2">
-                        {p.summary.slice(0, 120)}
-                      </p>
-                    )}
-                  </div>
+                <div className="flex items-center gap-2 mb-2 flex-wrap">
+                  <Badge
+                    variant="outline"
+                    className="text-xs text-rose-600 border-rose-200"
+                  >
+                    {a.category}
+                  </Badge>
+                  <span className="text-xs text-slate-400 flex items-center gap-1">
+                    <Clock className="w-3 h-3" />
+                    {a.date}
+                  </span>
+                  <span className="text-xs text-slate-500 flex items-center gap-1 ml-auto">
+                    <TrendingUp className="w-3 h-3" />
+                    {a.readNum.toLocaleString()} 阅读
+                  </span>
                 </div>
-                {p.sourceUrl && (
-                  <div className="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between">
-                    <a
-                      href={p.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs text-blue-500 hover:text-blue-700 hover:underline"
-                    >
-                      <ExternalLink className="w-3 h-3" />
-                      查看原始出处
-                    </a>
-                    <span className="text-xs text-slate-400">
-                      来源：{p.sourceName}
-                    </span>
-                  </div>
-                )}
+                <Link href={`/news/${a.slug}`} className="group">
+                  <h3 className="font-semibold text-slate-900 text-sm leading-snug mb-2 group-hover:text-blue-700 group-hover:underline">
+                    {a.title}
+                  </h3>
+                </Link>
+                <p className="text-xs text-slate-500 line-clamp-2 mb-3">
+                  {a.excerpt}
+                </p>
+                <div className="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
+                  <Link
+                    href={`/news/${a.slug}`}
+                    className="inline-flex items-center gap-1 text-xs text-blue-600 hover:text-blue-800 hover:underline font-medium"
+                  >
+                    查看解读
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                  <a
+                    href={a.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-blue-700 hover:underline whitespace-nowrap"
+                  >
+                    <ExternalLink className="w-3 h-3" />
+                    公众号原文
+                  </a>
+                </div>
               </CardContent>
             </Card>
           ))}
-          {!loading && previewProjects.length === 0 && (
-            <Card className="border-0 shadow-sm">
-              <CardContent className="p-8 text-center">
-                <Search className="w-8 h-8 text-slate-300 mx-auto mb-3" />
-                <p className="text-slate-500 text-sm">未找到匹配的项目</p>
-              </CardContent>
-            </Card>
-          )}
         </div>
       </section>
 
