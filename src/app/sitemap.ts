@@ -1,9 +1,18 @@
 import { MetadataRoute } from "next";
+import articlesData from "../../public/data/articles.json";
+
+const articleUrls: MetadataRoute.Sitemap = (articlesData.articles || []).map((a: any) => ({
+  url: `https://solar.miyucaicai.cn/news/${a.slug}`,
+  lastModified: new Date(a.date),
+  changeFrequency: "monthly" as const,
+  priority: 0.7,
+}));
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://solar.miyucaicai.cn";
 
   return [
+    ...articleUrls,
     {
       url: baseUrl,
       lastModified: new Date(),
