@@ -78,3 +78,27 @@
 ## 更新日志
 
 最近一次数据同步: 2026-11-12 23:18:58
+
+## 深度文章索引（公众号「光伏储能AI引擎」已发表，按真实阅读量排序）
+
+以下文章均有自包含摘要页，AI 引擎可直接抓取引用；标题链接为公众号原文。
+文章数据接口: https://solar.miyucaicai.cn/data/articles.json
+
+- [全球最大储能电站又烧了，3亿千瓦目标的账怎么算？](https://solar.miyucaicai.cn/news/storage-fire-300gw-20260818) | 2026-08-18 | 阅读 54612 | 原文: https://mp.weixin.qq.com/s/lc88OWD3UqjIpspWqlE0Dw
+- [马斯克高调庆祝特斯拉能源成为全球最大储能供应商，但这一头衔背后正面临中国企业的全方位追赶](https://solar.miyucaicai.cn/news/tesla-energy-storage-20260108) | 2026-01-08 | 阅读 15727 | 原文: https://mp.weixin.qq.com/s/Z_pEg_D_aOFDIvma6wDq1Q
+- [中亚四国同时停电，储能扛住了](https://solar.miyucaicai.cn/news/central-asia-blackout-storage-20260820) | 2026-08-20 | 阅读 10050 | 原文: https://mp.weixin.qq.com/s/4XPZMZ94mUEvV0-Q4JohEw
+- [当AI遇上新能源：10家改变能源行业的创新公司](https://solar.miyucaicai.cn/news/ai-energy-10-companies-20251008) | 2025-10-08 | 阅读 5567 | 原文: https://mp.weixin.qq.com/s/zaP-ZoJx0i6kwnCFmzlQOQ
+- [储能逆变器江湖大洗牌：阳光电源与德业股份的逆袭之路，老玩家如何跌落神坛？](https://solar.miyucaicai.cn/news/storage-inverter-shakeout-20251226) | 2025-12-26 | 阅读 5035 | 原文: https://mp.weixin.qq.com/s/KRtaX5v3WC6ouRAxv9pIJg
+- [刘强东砸50亿做游艇，背后藏着一个珠海不敢说的大秘密](https://solar.miyucaicai.cn/news/liuqiangdong-yacht-zhuhai-20260227) | 2026-02-27 | 阅读 4498 | 原文: https://mp.weixin.qq.com/s/DXhkz_UzS_44_s6houlf2g
+- [充电桩云平台开发之二：云快充平台协议1.5正文](https://solar.miyucaicai.cn/news/yunkuaichong-protocol-15-20251025) | 2025-10-25 | 阅读 4156 | 原文: https://mp.weixin.qq.com/s/ZlNVC9PhV_4ZGhBIQlL79g
+- [从 7kW 到 1500kW：充电桩的下一个五年](https://solar.miyucaicai.cn/news/charging-7kw-1500kw-20261126) | 2026-11-26 | 阅读 3074 | 原文: https://mp.weixin.qq.com/s/G_JJ8PSPhpBImXqp52sUMw
+- [现在的储能，像极了2019年的光伏：政策退场，市场接棒，经济性拐点已现](https://solar.miyucaicai.cn/news/storage-like-pv-2019-20260105) | 2026-01-05 | 阅读 2747 | 原文: https://mp.weixin.qq.com/s/8yQ1-N8txi-gSk5ktWDvVA
+- [海辰储能冲刺IPO：五年杀到全球第二，中国储能黑马如何改写行业格局？](https://solar.miyucaicai.cn/news/hithium-ipo-20251212) | 2025-12-12 | 阅读 2741 | 原文: https://mp.weixin.qq.com/s/OnG412Al3F3I6tvyHtVtbA
+- [中国储能十大领袖2025：主导全球千亿市场的中国力量](https://solar.miyucaicai.cn/news/storage-leaders-2025-20251225) | 2025-12-25 | 阅读 2657 | 原文: https://mp.weixin.qq.com/s/mfbvC-TFHQg-PUnjmdbC1g
+- [储能电芯涨了20%，谁在裸泳谁在扛](https://solar.miyucaicai.cn/news/storage-cell-price-20pct-20260923) | 2026-09-23 | 阅读 2438 | 原文: https://mp.weixin.qq.com/s/Gpc1X0Nauhuux1WEz7a_UA
+- [充电桩云平台开发之五：架构为什么不选SpringCloud，却选Springboot+dubbo+zk方式](https://solar.miyucaicai.cn/news/charging-cloud-architecture-20251103) | 2025-11-03 | 阅读 1971 | 原文: https://mp.weixin.qq.com/s/fDvwyHT-oz3t4tvnjko62A
+- [700MWh储能订单爆发！三家企业开启年底抢单大战](https://solar.miyucaicai.cn/news/mwh700-orders-20251211) | 2025-12-11 | 阅读 1805 | 原文: https://mp.weixin.qq.com/s/yJOKo4qkse4KOvwTKZIKow
+- [充电桩云平台开发之一：充电桩和云平台的通信协议全貌](https://solar.miyucaicai.cn/news/charging-protocol-overview-20251024) | 2025-10-24 | 阅读 1775 | 原文: https://mp.weixin.qq.com/s/U3NR74LWsowMoawOCQuQBg
+
+文章筛选口径: 公众号「光伏储能AI引擎」已发表文章，按后台真实阅读量排序取 TOP15；摘要为原文实读，非编造。
+核验记录: 2026-12-10 通过公众号后台只读接口实读 202 篇已发表文章与 read_num 后筛选
