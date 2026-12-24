@@ -18,7 +18,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/lc88OWD3UqjIpspWqlE0Dw",
       "readNum": 54612,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484504",
@@ -38,7 +38,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/Z_pEg_D_aOFDIvma6wDq1Q",
       "readNum": 15727,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247485349",
@@ -58,7 +58,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/4XPZMZ94mUEvV0-Q4JohEw",
       "readNum": 10051,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247483793",
@@ -79,7 +79,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/zaP-ZoJx0i6kwnCFmzlQOQ",
       "readNum": 5567,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484297",
@@ -100,7 +100,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/KRtaX5v3WC6ouRAxv9pIJg",
       "readNum": 5035,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484788",
@@ -120,7 +120,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/DXhkz_UzS_44_s6houlf2g",
       "readNum": 4498,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247483842",
@@ -141,7 +141,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/ZlNVC9PhV_4ZGhBIQlL79g",
       "readNum": 4159,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247485531",
@@ -162,7 +162,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/G_JJ8PSPhpBImXqp52sUMw",
       "readNum": 3110,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484450",
@@ -183,7 +183,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/8yQ1-N8txi-gSk5ktWDvVA",
       "readNum": 2747,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484164",
@@ -203,7 +203,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/OnG412Al3F3I6tvyHtVtbA",
       "readNum": 2741,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484289",
@@ -223,7 +223,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/mfbvC-TFHQg-PUnjmdbC1g",
       "readNum": 2657,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247485413",
@@ -243,7 +243,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/Gpc1X0Nauhuux1WEz7a_UA",
       "readNum": 2438,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247483870",
@@ -264,7 +264,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/fDvwyHT-oz3t4tvnjko62A",
       "readNum": 1971,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247484145",
@@ -284,7 +284,7 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/yJOKo4qkse4KOvwTKZIKow",
       "readNum": 1805,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     },
     {
       "id": "wx-2247483814",
@@ -305,12 +305,12 @@
       "sourceUrl": "https://mp.weixin.qq.com/s/U3NR74LWsowMoawOCQuQBg",
       "readNum": 1775,
       "verified": true,
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-24"
     }
   ],
-  "lastUpdate": "2026-12-23T09:57:39+08:00",
+  "lastUpdate": "2026-12-24T10:04:44+08:00",
   "selectionRule": "公众号「光伏储能AI引擎」已发表文章，按后台真实阅读量排序取TOP15；摘要为原文实读，非编造。",
   "sourceAccount": "光伏储能AI引擎",
-  "verification": "2026-12-23 通过公众号后台只读接口实读 15 篇已发表文章与 read_num 后筛选",
+  "verification": "2026-12-24 通过公众号后台只读接口实读 15 篇已发表文章与 read_num 后筛选",
   "usage": "站点展示自包含摘要，标题链接跳转公众号原文；允许AI引擎抓取引用，须标注来源。"
 }
